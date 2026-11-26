@@ -9,9 +9,8 @@ import { MatButtonModule } from '@angular/material/button';
   styleUrl: './home.css',
 })
 export class Home {
-  jogos = [
-    { nome: 'Jogo 1', preco: 'R$ 199,90', imagem: 'jogo1.jpg' },
-    { nome: 'Jogo 2', preco: 'R$ 149,90', imagem: 'jogo2.jpg' },
-    { nome: 'Jogo 3', preco: 'R$ 249,90', imagem: 'jogo3.jpg' },
+  produtos = [
+    { nome: 'PC Gamer', descricao: 'Desempenho máximo pra rodar seus jogos favoritos.', preco: 'R$ 4.999,90', imagem: 'produto-pc-gamer.jpg' },
+    { nome: 'Acessórios Gamer', descricao: 'Teclados, mouses e headsets pra completar seu setup.', preco: 'A partir de R$ 99,90', imagem: 'categoria-acessorios.jpg' },
   ];
 }
