@@ -1,1 +1,21 @@
-<p>home works!</p>
+<section class="text-center py-4">
+  <h1>Bem-vindo à Game Mania</h1>
+  <p class="lead">Os melhores jogos eletrônicos você encontra aqui.</p>
+</section>
+
+<div class="row g-4">
+  @for (jogo of jogos; track jogo.nome) {
+    <div class="col-12 col-md-4">
+      <mat-card>
+        <img mat-card-image [src]="'img/' + jogo.imagem" [alt]="jogo.nome">
+        <mat-card-header>
+          <mat-card-title>{{ jogo.nome }}</mat-card-title>
+          <mat-card-subtitle>{{ jogo.preco }}</mat-card-subtitle>
+        </mat-card-header>
+        <mat-card-actions>
+          <button mat-flat-button>Comprar</button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+  }
+</div>
